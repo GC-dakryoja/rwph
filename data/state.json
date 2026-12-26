@@ -1,6 +1,6 @@
 {
  "player": "SKL_dakryoja",
- "lastWave": 3233009,
+ "lastWave": 3233017,
  "hours": {
   "2026-12-26T01": {
    "count": 105,
@@ -95,8 +95,8 @@
    "gain": 0
   },
   "2026-12-27T00": {
-   "count": 0,
-   "gain": 0
+   "count": 2,
+   "gain": 8
   }
  },
  "season": {
@@ -187,5 +187,5 @@
    "total": 25
   }
  ],
- "updated": 1798298294554
+ "updated": 1798298356554
 }
